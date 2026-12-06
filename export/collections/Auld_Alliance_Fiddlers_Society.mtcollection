@@ -1,0 +1,118 @@
+{
+  "collectionName": "Auld Alliance Fiddlers Society",
+  "collectionTunes": [
+    {
+      "tune": {
+        "title": "John Allan's",
+        "keys": "A",
+        "category": "jig",
+        "theSessionID": 21206
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=Z6189zrvf8U",
+      "recordingParameters": {},
+      "settingParameters": {}
+    },
+    {
+      "tune": {
+        "title": "The Lass That Made The Bed For Me",
+        "keys": "Am",
+        "category": "reel",
+        "theSessionID": 4034
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=CuR6Oc5rWx8",
+      "settingParameters": {
+        "msPerMeasure": 1300
+      }
+    },
+    {
+      "favouriteSetting": 2,
+      "favouriteRecording": "https://link.deezer.com/s/34chiJvuvWkTOypNSNqhM",
+      "recordingParameters": {
+        "startsAt": "7:02"
+      },
+      "settingParameters": {
+        "msPerMeasure": 1200
+      },
+      "tune": {
+        "keys": "Bm",
+        "title": "Superfly",
+        "category": "reel",
+        "theSessionID": 9942
+      }
+    },
+    {
+      "tune": {
+        "title": "The Banks Of Spey",
+        "keys": "Am",
+        "category": "strathspey",
+        "theSessionID": 14498
+      },
+      "favouriteSetting": 3,
+      "favouriteRecording": "https://www.youtube.com/watch?v=iCt49ixGi7E&t=210s",
+      "settingParameters": {
+        "msPerMeasure": 2200
+      }
+    },
+    {
+      "tune": {
+        "title": "The Famous Baravan",
+        "keys": "D",
+        "category": "jig",
+        "theSessionID": 5386
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=AkJZvMack00&t=104s",
+      "recordingParameters": {},
+      "settingParameters": {}
+    },
+    {
+      "favouriteSetting": 22,
+      "recordingParameters": {},
+      "settingParameters": {},
+      "tune": {
+        "keys": "D",
+        "title": "I Ne’er Shall Wean Her",
+        "category": "jig",
+        "theSessionID": 803
+      },
+      "favouriteRecording": "https://youtu.be/45bVw3jjd3U?is=VLYqcLbWjbvVgtt2"
+    },
+    {
+      "tune": {
+        "title": "The Raivlin",
+        "keys": "D",
+        "category": "reel",
+        "theSessionID": 10342
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=n9FjzDo6F8g&t=15s"
+    },
+    {
+      "tune": {
+        "title": "Up Da Stroods",
+        "keys": "Bm-D",
+        "category": "reel",
+        "theSessionID": 9574
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=FRh2qun2iiI&t=279s"
+    },
+    {
+      "tune": {
+        "title": "Cathcart",
+        "keys": "Amix-D",
+        "category": "march",
+        "theSessionID": 12656
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=a4W2u1J5ykM",
+      "recordingParameters": {},
+      "settingParameters": {}
+    },
+    {
+      "tune": {
+        "title": "Buntàta 's Sgadan",
+        "keys": "Am",
+        "category": "reel",
+        "theSessionID": 4389
+      },
+      "favouriteRecording": "https://www.youtube.com/watch?v=c8c6qeidH8s&t=17s"
+    }
+  ]
+}

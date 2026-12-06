@@ -1,0 +1,391 @@
+{
+  "sflName": "Jigs and Gigs",
+  "sflSets": [
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Castle Kelly",
+              "keys": "Am",
+              "category": "reel",
+              "theSessionID": 21
+            }
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Rolling In The Ryegrass",
+              "keys": "D",
+              "category": "reel",
+              "theSessionID": 87
+            }
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Doon",
+              "keys": "D",
+              "category": "reel",
+              "theSessionID": 438
+            }
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Dan Breen's",
+              "keys": "G",
+              "category": "reel",
+              "theSessionID": 999
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Otter's Holt",
+              "keys": "Bm",
+              "category": "reel",
+              "theSessionID": 636
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Toss The Feathers",
+              "keys": "Edor",
+              "category": "reel",
+              "theSessionID": 113
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Sweeney's Buttermilk",
+              "keys": "Bm",
+              "category": "reel",
+              "theSessionID": 556
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Bus Stop",
+              "keys": "Am",
+              "category": "reel",
+              "theSessionID": 1810
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Dick Gossip's",
+              "keys": "D",
+              "category": "reel",
+              "theSessionID": 408
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "McGoldrick's",
+              "keys": "D",
+              "category": "Jig",
+              "theSessionID": 628
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "favouriteSetting": 5,
+            "favouriteRecording": "https://www.deezer.com/track/2472109631",
+            "tune": {
+              "keys": "F#m",
+              "title": "Nina's",
+              "category": "jig",
+              "theSessionID": 7272
+            }
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Cat's Meow",
+              "keys": "D",
+              "category": "jig",
+              "theSessionID": 342
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Muireann's",
+              "keys": "Bm G D Bm",
+              "category": "jig",
+              "theSessionID": 1902
+            },
+            "favouriteRecording": "https://link.deezer.com/s/34EJ963k8KWQ61YuI6qIb"
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Humours Of Ballyloughlin",
+              "keys": "Dmix ",
+              "category": "jig",
+              "theSessionID": 210
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Leitrim Fancy",
+              "keys": "D",
+              "category": "jig",
+              "theSessionID": 467
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "favouriteSetting": 1,
+            "recordingParameters": {
+              "startsAt": "2:34"
+            },
+            "settingParameters": {
+              "msPerMeasure": 1300
+            },
+            "tune": {
+              "keys": "G",
+              "title": "The Kesh",
+              "category": "jig",
+              "theSessionID": 55
+            },
+            "favouriteRecording": "https://link.deezer.com/s/34wNifOoKjluPZh5Am962"
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Morrison's",
+              "keys": "Em",
+              "category": "jig",
+              "theSessionID": 71
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Monaghan",
+              "keys": "Em",
+              "category": "jig",
+              "theSessionID": 67
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "favouriteRecording": "https://link.deezer.com/s/34dJFXxYvfm205rRRmi4I",
+            "recordingParameters": {},
+            "settingParameters": {
+              "msPerMeasure": 1300
+            },
+            "tune": {
+              "keys": "Ador○○○",
+              "title": "Dusty Windowsills",
+              "category": "jig",
+              "theSessionID": 29
+            }
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Banish Misfortune",
+              "keys": "Dmix○○○",
+              "category": "jig",
+              "theSessionID": 9
+            },
+            "recordingParameters": {},
+            "settingParameters": {},
+            "favouriteRecording": "https://link.deezer.com/s/34wgTkfcze0a4ZGfT3Ngn"
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Off To California",
+              "keys": "G",
+              "category": "hornpipe",
+              "theSessionID": 30
+            }
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "favouriteSetting": 11,
+            "recordingParameters": {},
+            "settingParameters": {},
+            "tune": {
+              "keys": "Em",
+              "title": "The Rights of Man",
+              "category": "hornpipe",
+              "theSessionID": 83
+            },
+            "favouriteRecording": "https://link.deezer.com/s/34sR5OYuvp2kxlnY4phgQ"
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "The Pride Of Petravore",
+              "keys": "Em",
+              "category": "hornpipe",
+              "theSessionID": 82
+            },
+            "favouriteRecording": "https://youtu.be/RLsOxZtduNA?is=MFnFFQmvKgZ4-rxP",
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Josefin's",
+              "keys": "G",
+              "category": "waltz",
+              "theSessionID": 1016
+            },
+            "recordingParameters": {},
+            "settingParameters": {}
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    },
+    {
+      "ftsList": [
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Far Away",
+              "keys": "Bm",
+              "category": "waltz",
+              "theSessionID": 187
+            }
+          },
+          "fpcRepeat": 2
+        },
+        {
+          "fpcCard": {
+            "tune": {
+              "title": "Sangshyttevalsen",
+              "keys": "Bm",
+              "category": "waltz",
+              "theSessionID": 11289
+            }
+          },
+          "fpcRepeat": 2
+        }
+      ]
+    }
+  ]
+}
